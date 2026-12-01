@@ -1,0 +1,15 @@
+{{- $img := .Get "image" -}}
+{{- $side := .Get "side" | default "right" -}}
+{{- $hasImg := and $img (fileExists (printf "static%s" $img)) -}}
+<section class="about-section{{ if $hasImg }} about-{{ $side }}{{ end }}">
+  <div class="about-text">
+    <div class="about-title">{{ .Get "title" }}</div>
+    {{ .Inner | markdownify }}
+  </div>
+  {{- if $hasImg }}
+  <figure class="about-figure">
+    <img src="{{ $img }}" alt="{{ .Get "caption" }}" loading="lazy">
+    {{- with .Get "caption" }}<figcaption>{{ . | markdownify }}</figcaption>{{ end }}
+  </figure>
+  {{- end }}
+</section>
