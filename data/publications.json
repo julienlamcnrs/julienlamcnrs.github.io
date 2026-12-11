@@ -1,5 +1,24 @@
 [
   {
+    "key": "jsubmitted6",
+    "title": "Too cold to be the carrier? Titanium carbide nanoparticles and the 21µm feature. Finite-temperature infrared spectra from machine-learning molecular dynamics",
+    "authors": [
+      "J. Fabila",
+      "J. Lam",
+      "J. J. Piñero",
+      "S. T. Bromley"
+    ],
+    "authors_text": "J. Fabila, J. Lam, J. J. Piñero, S. T. Bromley",
+    "year": "2026",
+    "journal": "",
+    "note": "Submitted",
+    "doi": "",
+    "url": "",
+    "status": "Submitted",
+    "bibtex": "@unpublished{jsubmitted6,\n  note = {Submitted},\n  year = {2026},\n  title = {Too cold to be the carrier? Titanium carbide nanoparticles and the 21µm feature. Finite-temperature infrared spectra from machine-learning molecular dynamics},\n  author = {J. Fabila, J. Lam, J. J. Piñero and S. T. Bromley}\n}",
+    "search": "too cold to be the carrier? titanium carbide nanoparticles and the 21µm feature. finite-temperature infrared spectra from machine-learning molecular dynamics j. fabila, j. lam, j. j. piñero and s. t. bromley 2026 submitted  "
+  },
+  {
     "key": "vsubmitted1",
     "title": "Predicting adsorption properties in nanoparticles with sparse linear regression",
     "authors": [
