@@ -1,0 +1,29 @@
+#!/usr/bin/env bash
+# Usage: bash pack_site.sh [path/to/hugo/project]   (default: current folder)
+set -euo pipefail
+ 
+cd "${1:-.}"
+out="hugo-template-files.zip"
+ 
+files=()
+for f in hugo.toml hugo.yaml hugo.json config.toml config.yaml config.json config \
+         layouts assets themes/LoveIt/layouts themes/LoveIt/assets/css themes/LoveIt/theme.toml; do
+  if [ -e "$f" ]; then
+    files+=("$f")
+    echo "Adding:  $f"
+  fi
+done
+ 
+if [ ${#files[@]} -eq 0 ]; then
+  echo "Nothing found. Run this from the root of your Hugo project." >&2
+  exit 1
+fi
+ 
+command -v zip >/dev/null || { echo "Please install 'zip' first." >&2; exit 1; }
+ 
+rm -f "$out"
+zip -qr "$out" "${files[@]}" -x '*.DS_Store'
+ 
+echo "Created: $(pwd)/$out ($(du -h "$out" | cut -f1))"
+echo "Check the config files for passwords or private tokens before sharing."
+ 

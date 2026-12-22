@@ -3,7 +3,27 @@
         <title>All Posts - Julien Lam&#39;s homepage</title>
         <link>http://localhost:1313/posts/</link>
         <description>All Posts | Julien Lam&#39;s homepage</description>
-        <generator>Hugo -- gohugo.io</generator><language>en-us</language><lastBuildDate>Thu, 01 Oct 2026 00:00:00 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/posts/" rel="self" type="application/rss+xml" /><item>
+        <generator>Hugo -- gohugo.io</generator><language>en-us</language><lastBuildDate>Wed, 09 Dec 2026 00:00:00 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/posts/" rel="self" type="application/rss+xml" /><item>
+    <title>Dec 9th, 2026</title>
+    <link>http://localhost:1313/posts/2026-12-09-news/</link>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 &#43;0000</pubDate>
+    <author>Julien Lam</author>
+    <guid>http://localhost:1313/posts/2026-12-09-news/</guid>
+    <description><![CDATA[<div class="featured-image">
+                <img src="/WelcomeDayAfaf.jpg" referrerpolicy="no-referrer">
+            </div><p>At the UMET PhD Welcome Day, Afaf Hrif gave a short presentation of her PhD project: “Use of High Pressures for the Synthesis of New, Optimized Forms of Active Pharmaceutical Ingredients (APIs)”. Great job Afaf, and welcome again!</p>]]></description>
+</item>
+<item>
+    <title>Dec 2nd, 2026</title>
+    <link>http://localhost:1313/posts/2026-12-02-news/</link>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 &#43;0000</pubDate>
+    <author>Julien Lam</author>
+    <guid>http://localhost:1313/posts/2026-12-02-news/</guid>
+    <description><![CDATA[<div class="featured-image">
+                <img src="/PhDLorena.jpg" referrerpolicy="no-referrer">
+            </div><p>Congratulations to Dr. Lorena Chabeaud, who successfully defended her PhD thesis entitled “Dynamic restructuring of gold nanoparticles under hydrogen: from DFT to machine-learning interatomic potentials”! It was a great moment for this work at the interface between <a href="https://www.icgm.fr/" target="_blank" rel="noopener noreffer ">ICGM</a> in Montpellier and <a href="https://umet.univ-lille.fr/" target="_blank" rel="noopener noreffer ">UMET</a> in Lille. We wish her all the best for the next steps of her career.</p>]]></description>
+</item>
+<item>
     <title>Oct 1st, 2026</title>
     <link>http://localhost:1313/posts/2026-10-01-news/</link>
     <pubDate>Thu, 01 Oct 2026 00:00:00 &#43;0000</pubDate>
@@ -86,26 +106,6 @@
     <description><![CDATA[<div class="featured-image">
                 <img src="/images/2025/10/image-w1024.png" referrerpolicy="no-referrer">
             </div><p>Proud that <a href="https://www.researchgate.net/profile/Quentin-Gromoff" target="_blank" rel="noopener noreffer ">Quentin Gromoff</a> succesfully defended his thesis named: “Machine Learning Approaches to the Simulation of Nanoparticle Crystallization“. Massive thank you to his PhD committee including <a href="https://www.icmmo.universite-paris-saclay.fr/fr/perso/jerome-creuze/" target="_blank" rel="noopener noreffer ">Jérôme Creuze</a>, <a href="https://scholar.google.com/citations?user=YdTTu-wAAAAJ&amp;hl=fr" target="_blank" rel="noopener noreffer ">Christinne Mottet</a>, <a href="https://scholar.google.com/citations?user=0LJzefAAAAAJ&amp;hl=fr" target="_blank" rel="noopener noreffer ">Mathias Rapacioli</a> and <a href="https://emiliegaudry.perso.univ-lorraine.fr/" target="_blank" rel="noopener noreffer ">Emilie Gaudry</a>. Special thank as well to my partner in crime <a href="https://scholar.google.com/citations?user=WnI2gnAAAAAJ&amp;hl=fr" target="_blank" rel="noopener noreffer ">Magali Benoit</a> for the co-supervision.</p>]]></description>
-</item>
-<item>
-    <title>September 26th, 2025</title>
-    <link>http://localhost:1313/posts/2025-09-26-news/</link>
-    <pubDate>Fri, 26 Sep 2025 00:00:00 &#43;0000</pubDate>
-    <author>Julien Lam</author>
-    <guid>http://localhost:1313/posts/2025-09-26-news/</guid>
-    <description><![CDATA[<div class="featured-image">
-                <img src="/images/2025/09/image-4-w1024.png" referrerpolicy="no-referrer">
-            </div><p>Very excited to announce that our projet NanoPHIA is now funded by the <a href="https://www.pepr-diadem.fr/" target="_blank" rel="noopener noreffer ">PEPR Diadem</a>! We will receive 905k€ to work on the formation process in physical synthesis of nanoparticles by exploiting AI to couple characterisation, in-situ measurement and simulations. It will a collaboration with <a href="https://cemes.fr/" target="_blank" rel="noopener noreffer ">CEMES</a>, <a href="https://w3.insp.upmc.fr/en/insp-en/" target="_blank" rel="noopener noreffer ">INSP</a> and <a href="https://ilm.univ-lyon1.fr/" target="_blank" rel="noopener noreffer ">ILM</a> and 4 postdocs will be hired soon to do both simulations and experiments.</p>]]></description>
-</item>
-<item>
-    <title>September 1st, 2025</title>
-    <link>http://localhost:1313/posts/2025-09-01-news/</link>
-    <pubDate>Mon, 01 Sep 2025 00:00:00 &#43;0000</pubDate>
-    <author>Julien Lam</author>
-    <guid>http://localhost:1313/posts/2025-09-01-news/</guid>
-    <description><![CDATA[<div class="featured-image">
-                <img src="/images/2025/09/image-2-w612.png" referrerpolicy="no-referrer">
-            </div><p>As every year, we are hiring summer internship students. If you are interested in working around machine-learning, atomistic simulations, nanoparticle or nucleation, please feel free to send me CV and cover letter. More info <a href="https://stages.phys.ens.psl.eu/OffresPDF/Offre-99049.pdf" target="_blank" rel="noopener noreffer ">here</a> and <a href="https://stages.phys.ens.psl.eu/OffresPDF/Offre-51786.pdf" target="_blank" rel="noopener noreffer ">here</a>.</p>]]></description>
 </item>
 </channel>
 </rss>
