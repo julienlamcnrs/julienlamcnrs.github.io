@@ -29,14 +29,33 @@
       "J. Lam"
     ],
     "authors_text": "V. Sanguinetti, L. Chabeaud, J. Nagerl, M. Prévot, J. Lam",
-    "year": "2026",
+    "year": "2027",
     "journal": "",
     "note": "Submitted",
     "doi": "",
     "url": "",
     "status": "Submitted",
-    "bibtex": "@unpublished{vsubmitted1,\n  note = {Submitted},\n  year = {2026},\n  title = {Predicting adsorption properties in nanoparticles with sparse linear regression},\n  author = {V. Sanguinetti, L. Chabeaud, J. Nagerl, M. Prévot, J. Lam}\n}",
-    "search": "predicting adsorption properties in nanoparticles with sparse linear regression v. sanguinetti, l. chabeaud, j. nagerl, m. prévot, j. lam 2026 submitted  "
+    "bibtex": "@unpublished{vsubmitted1,\n  note = {Submitted},\n  year = {2027},\n  title = {Predicting adsorption properties in nanoparticles with sparse linear regression},\n  author = {V. Sanguinetti, L. Chabeaud, J. Nagerl, M. Prévot, J. Lam}\n}",
+    "search": "predicting adsorption properties in nanoparticles with sparse linear regression v. sanguinetti, l. chabeaud, j. nagerl, m. prévot, j. lam 2027 submitted  "
+  },
+  {
+    "key": "rsubmitted2",
+    "title": "Computational challenges in modelling nanoparticle nucleation",
+    "authors": [
+      "R. Tabacco",
+      "G. Alou",
+      "T. Devergne",
+      "J. Lam"
+    ],
+    "authors_text": "R. Tabacco, G. Alou, T. Devergne, J. Lam",
+    "year": "2027",
+    "journal": "",
+    "note": "Submitted",
+    "doi": "",
+    "url": "",
+    "status": "Submitted",
+    "bibtex": "@unpublished{rsubmitted2,\n  note = {Submitted},\n  year = {2027},\n  title = {Computational challenges in modelling nanoparticle nucleation},\n  author = {R. Tabacco, G. Alou, T. Devergne, J. Lam}\n}",
+    "search": "computational challenges in modelling nanoparticle nucleation r. tabacco, g. alou, t. devergne, j. lam 2027 submitted  "
   },
   {
     "key": "rsubmitted5",
@@ -47,14 +66,14 @@
       "J. Lam"
     ],
     "authors_text": "R. Tabacco, J. Furstoss, J. Lam",
-    "year": "2026",
+    "year": "2027",
     "journal": "",
     "note": "Submitted",
     "doi": "",
     "url": "",
     "status": "Submitted",
-    "bibtex": "@unpublished{rsubmitted5,\n  note = {Submitted},\n  year = {2026},\n  title = {Melting mechanisms in core@shell nanoparticles: a molecular dynamics study},\n  author = {R. Tabacco, J. Furstoss and J. Lam}\n}",
-    "search": "melting mechanisms in core@shell nanoparticles: a molecular dynamics study r. tabacco, j. furstoss and j. lam 2026 submitted  "
+    "bibtex": "@unpublished{rsubmitted5,\n  note = {Submitted},\n  year = {2027},\n  title = {Melting mechanisms in core@shell nanoparticles: a molecular dynamics study},\n  author = {R. Tabacco, J. Furstoss and J. Lam}\n}",
+    "search": "melting mechanisms in core@shell nanoparticles: a molecular dynamics study r. tabacco, j. furstoss and j. lam 2027 submitted  "
   },
   {
     "key": "asubmitted6",
@@ -75,14 +94,14 @@
       "D. Amans"
     ],
     "authors_text": "A. Chemin, G. Laurens, J. Lam, A. Corne, C. Martinet, C. Dujardin, G. Ledoux, K. Lebbou, F. Chaput, B. Gokce, S. Barcikowski, T. Albaret, D. Amans",
-    "year": "2026",
+    "year": "2027",
     "journal": "",
     "note": "Submitted",
     "doi": "",
     "url": "",
     "status": "Submitted",
-    "bibtex": "@unpublished{asubmitted6,\n  note = {Submitted},\n  year = {2026},\n  title = {Laser-Ablation Synthesis of Colloidal Metastable Nanoruby Stabilized by MEEAA Ligands},\n  author = {A. Chemin, G. Laurens, J. Lam, A. Corne, C. Martinet, C. Dujardin, G. Ledoux, K. Lebbou, F. Chaput, B. Gokce, S. Barcikowski, T. Albaret and D. Amans}\n}",
-    "search": "laser-ablation synthesis of colloidal metastable nanoruby stabilized by meeaa ligands a. chemin, g. laurens, j. lam, a. corne, c. martinet, c. dujardin, g. ledoux, k. lebbou, f. chaput, b. gokce, s. barcikowski, t. albaret and d. amans 2026 submitted  "
+    "bibtex": "@unpublished{asubmitted6,\n  note = {Submitted},\n  year = {2027},\n  title = {Laser-Ablation Synthesis of Colloidal Metastable Nanoruby Stabilized by MEEAA Ligands},\n  author = {A. Chemin, G. Laurens, J. Lam, A. Corne, C. Martinet, C. Dujardin, G. Ledoux, K. Lebbou, F. Chaput, B. Gokce, S. Barcikowski, T. Albaret and D. Amans}\n}",
+    "search": "laser-ablation synthesis of colloidal metastable nanoruby stabilized by meeaa ligands a. chemin, g. laurens, j. lam, a. corne, c. martinet, c. dujardin, g. ledoux, k. lebbou, f. chaput, b. gokce, s. barcikowski, t. albaret and d. amans 2027 submitted  "
   },
   {
     "key": "j20262",
@@ -93,14 +112,14 @@
       "J. Lam"
     ],
     "authors_text": "J. Sandberg, G. Dusson, J. Lam",
-    "year": "2026",
+    "year": "2027",
     "journal": "",
     "note": "Submitted",
     "doi": "",
     "url": "https://arxiv.org/abs/2610.14239",
     "status": "Submitted",
-    "bibtex": "@unpublished{j20262,\n  note = {Submitted},\n  url = {https://arxiv.org/abs/2610.14239},\n  year = {2026},\n  title = {Benchmarking machine-learning interatomic potentials using classical force fields},\n  author = {J. Sandberg, G. Dusson and J. Lam}\n}",
-    "search": "benchmarking machine-learning interatomic potentials using classical force fields j. sandberg, g. dusson and j. lam 2026 submitted  "
+    "bibtex": "@unpublished{j20262,\n  note = {Submitted},\n  url = {https://arxiv.org/abs/2610.14239},\n  year = {2027},\n  title = {Benchmarking machine-learning interatomic potentials using classical force fields},\n  author = {J. Sandberg, G. Dusson and J. Lam}\n}",
+    "search": "benchmarking machine-learning interatomic potentials using classical force fields j. sandberg, g. dusson and j. lam 2027 submitted  "
   },
   {
     "key": "c20263",
@@ -112,14 +131,14 @@
       "P. Mignon"
     ],
     "authors_text": "C. Bousige, J. Furstoss, J. Lam, P. Mignon",
-    "year": "2026",
+    "year": "2027",
     "journal": "",
     "note": "Submitted",
     "doi": "",
     "url": "https://arxiv.org/abs/2606.03886",
     "status": "Submitted",
-    "bibtex": "@unpublished{c20263,\n  note = {Submitted},\n  url = {https://arxiv.org/abs/2606.03886},\n  year = {2026},\n  title = {Deciphering borophene growth pathways with data-driven simulations},\n  author = {C. Bousige, J. Furstoss, J. Lam and P. Mignon}\n}",
-    "search": "deciphering borophene growth pathways with data-driven simulations c. bousige, j. furstoss, j. lam and p. mignon 2026 submitted  "
+    "bibtex": "@unpublished{c20263,\n  note = {Submitted},\n  url = {https://arxiv.org/abs/2606.03886},\n  year = {2027},\n  title = {Deciphering borophene growth pathways with data-driven simulations},\n  author = {C. Bousige, J. Furstoss, J. Lam and P. Mignon}\n}",
+    "search": "deciphering borophene growth pathways with data-driven simulations c. bousige, j. furstoss, j. lam and p. mignon 2027 submitted  "
   },
   {
     "key": "s20271",
