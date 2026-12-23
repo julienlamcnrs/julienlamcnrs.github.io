@@ -15,7 +15,7 @@ toc:
 {{< member name="Roberto Tabacco" role="PhD student" years="since 2024" img="/images/2024/03/roberto.png" topic="Nucleation in dilute systems using rare-event sampling" note="Co-supervised with <a href='https://scholar.google.com/citations?user=K71MY2sAAAAJ&hl=fr/'>Jean Furstoss</a> (PPrime)" >}}
 {{< /people >}}
 
-# Past students
+# Past group members 
 
 {{< people >}}
 {{< member name="Lorena Chabeaud" role="PhD student" years="2023–2026" img="/images/2024/01/lorena.png" topic="Structural dynamics of nanoparticles in hydrogen" note="Co-supervised with <a href='https://www.icgm.fr/hazar-guesmi/'>Hazar Guesmi</a> (ICGM)" >}}
