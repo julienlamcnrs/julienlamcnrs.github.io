@@ -578,3 +578,10 @@ font-size: 0.7rem;
   .about-right, .about-left { grid-template-columns: 1fr; }
   .about-left .about-figure { order: 0; }
 }
+
+// Page About : texte justifié
+.about-text p,
+.content:has(.about-section) > p {
+  text-align: justify;
+  hyphens: auto;
+}
